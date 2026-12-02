@@ -1,10 +1,9 @@
-# GitHub Profile
+![Y-RyuZU's GitHub stats](https://github-readme-stats-lake-delta-18.vercel.app/api?username=Y-RyuZU&show_icons=true&count_private=true&include_all_commits=true&theme=dark)
 
-[GitHub活動ダッシュボードを開く](https://github-readme-stats-lake-delta-18.vercel.app/api/activity)
+![Top Langs](https://github-readme-stats-lake-delta-18.vercel.app/api/top-langs/?username=Y-RyuZU&orgs=AstarWorks&langs_count=12&layout=compact&theme=dark)
 
-<a href="https://github-readme-stats-lake-delta-18.vercel.app/api/activity">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-lake-delta-18.vercel.app/api/activity?format=svg&amp;theme=dark">
-    <img src="https://github-readme-stats-lake-delta-18.vercel.app/api/activity?format=svg&amp;theme=light" alt="活動の推移、曜日と時間帯のコミット活動、個人とAstarWorksの言語構成。クリックして期間や集計単位を切り替えられるページを開く。">
-  </picture>
-</a>
+![Contribution Activity](https://github-readme-stats-lake-delta-18.vercel.app/api/activity?chart=timeline&theme=dark)
+
+![Commit Activity by Weekday](https://github-readme-stats-lake-delta-18.vercel.app/api/activity?chart=weekday&theme=dark)
+
+![Commit Activity by Hour (JST)](https://github-readme-stats-lake-delta-18.vercel.app/api/activity?chart=hour&theme=dark)
